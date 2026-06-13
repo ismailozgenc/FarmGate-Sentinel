@@ -177,28 +177,6 @@ The system should be verified at subsystem and integration level.
 | WAN recovery buffer drain success | ≥ 85% |
 | Incident media retention | At least 7 days |
 
-## Security and Privacy
-
-FarmGate Sentinel is designed for monitored agricultural areas. The system uses cameras for wildlife/security monitoring and does not perform facial recognition. Access-controlled cloud services should be used so that only authorized users can view incidents or trigger control actions.
-
-Recommended security practices:
-
-- Use WPA2-protected Wi-Fi between nodes and gateway
-- Use HTTPS for cloud communication
-- Store credentials outside source code
-- Restrict actuator commands by user role
-- Keep cloud API keys and tokens in environment variables
-- Avoid committing captured images or private datasets to the repository
-
-## Development Notes
-
-- Keep edge, gateway, cloud, and mobile modules independently runnable.
-- Store hardware pin mappings in a single configuration file.
-- Keep model files versioned separately from application logic.
-- Log timestamps at capture, gateway receipt, detection, upload, and mobile receipt stages.
-- Use replay tests for repeatable gateway and cloud validation.
-- Keep test data small in the repository and store large datasets externally.
-
 ## Team
 
 Developed by Team 2 for Bilkent University EEE 495.
@@ -208,13 +186,6 @@ Developed by Team 2 for Bilkent University EEE 495.
 - İsmail Özgenç — Cloud infrastructure and inter-platform communication
 - Zeynep İrem İpek — Mobile application and notification interface
 
-## License
-
-Add the project license here.
-
-```text
-MIT License, Apache-2.0, or private academic use only
-```
 
 ## Acknowledgements
 
